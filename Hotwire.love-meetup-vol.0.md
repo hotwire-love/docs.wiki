@@ -61,3 +61,33 @@
 			- Turbo streamは2種類の使い方がどちらもTurbo streamなのはなぜ？
 				- Action cableっぽい動きだったりフォームを送信したときのレスポンスだったり
 	- 小規模な案件向け？大規模でもいける？
+
+- 懇親会
+  - 実装例を見れるサイトはあるか？
+    - 見せられるのはないが、  hey.com は turbo で作られているらしい
+    - レシピ集的なものがあるらしい 
+      - https://github.com/thoughtbot/hotwire-example-template
+      - https://www.betterstimulus.com/
+  - 便利なライブラリ
+    - stimulus use https://github.com/stimulus-use/stimulus-use
+      - connect や disconnect では足りないイベントを追加してくれる等等
+        - appear/disappear 画面に入ってきた瞬間に呼んでくれる
+  - リアルタイムバリデーションどうする
+    - フロントにもバリデーションロジックを描くのやりたくない
+    - form ごと書き換えるのはどう？
+      - 一つだけ入力すると全部にエラー表示されるのでつらい
+    - 必須の扱いが難しい
+      - うまく必須を外すことができたらうまく行くかも
+      - hey.com はどうしてる？
+        - １画面のフィールド数がそもそも少なくて、リアルタイムバリデーションの必要性が少ない
+      - input の params の順番が保証されてるなら、入力状況から必須エラーの表示を制御できそう
+      - youtube の例
+        - https://www.youtube.com/watch?v=9zJ-r3Rsx7Q&ab_channel=SupeRailsbyYaroslavShmarov
+        - エラーエリアにエラー情報を表示してる
+      - turbo_stream で各フィールドごとに書き換えればできそう
+  - 小さく始めるとは？
+    - 全体ではきって一部だけ有効にする
+  - 今後やりたいことは？
+    - コードリーディングとかしたいかも
+
+     
