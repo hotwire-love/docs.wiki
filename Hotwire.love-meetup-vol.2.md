@@ -1,0 +1,53 @@
+## 自己紹介
+- ひーくん
+    - Hotwire使い倒してます
+- そん
+    - Railsはある程度使えるようになった
+    - Firebase、Reactがメイン
+    - 軽く経験者、昔はHotwire切る派
+- かどっち
+    - Railsつかうけど、Vue/Reactと使い分けるのはしんどい
+- かわたく
+    - Rails1年半
+    - Hotwireは昨日触った
+- もりた
+    - フリーランスRailsエンジニア、Rails 5〜6年
+    - 既存アプリの保守が多い
+    - 最近久々にrails newした
+    - Hotwireを本格的に使ってもいいのか
+- ニャタリさん
+    - Rails 3から
+    - Hotwireをもっと広げたい
+    - わかりやすく解説して啓蒙したい
+- いちろー
+    - Rails 2.2から使ってます
+    - 一部実案件で使ってます
+    - 合宿帰りでお疲れ
+    - ある程度知識はあるが勉強中
+- かわまた
+    - ラプラス
+    - Python、TSでVue
+    - Railsも以前やっていた
+    - Hotwireの知識はほとんどない
+- かとう
+    - Redmineのコミュニティ with ながせさん
+    - HotwireをRedmineに！
+- ながせ
+    - Vol.0参加
+    - rails newやったことがない、Redmineプラグインをnewしてる
+    - wikiをリアルタイムで更新できたりすると嬉しい
+- まつだ
+    - 海外のプログラミングスクールのローカライズ
+    - Railsで社内ツールを作ってた、独学で
+    - Rails 6ぐらい、7は初めて
+
+## モブプロタイム〜
+
+- 調整さん、ではなく投票さん
+- 設計 https://miro.com/app/board/uXjVPSNbiAc=/
+- esbuildを使う、importmapは管理が難しい、まだ速すぎる
+- DBだけDockerにしてます
+- モデルの名前付けで盛り上がる
+- hamlの人が多いけど、erbもちらほら
+- Pollをcreateしてnewするところまでやった
+- リポジトリはここ https://github.com/hotwire-love/touhyosan
