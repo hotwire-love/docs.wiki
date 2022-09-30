@@ -51,3 +51,4 @@
 - hamlの人が多いけど、erbもちらほら
 - Pollをcreateしてnewするところまでやった
 - リポジトリはここ https://github.com/hotwire-love/touhyosan
+- 作ったコードはこれ https://github.com/hotwire-love/touhyosan/pull/1
