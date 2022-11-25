@@ -10,7 +10,7 @@
     * Rails と Stimulus を普段から使っている
     * 最近の Hotwire
         * Outlet API が入った
-        * DHH の Hotwire かんが分かる
+        * DHH の Hotwire 観が分かって面白い
 * やすさん
     * Hotwire を使う機会を作っていきたい
     * アンケートツールを作る予定
