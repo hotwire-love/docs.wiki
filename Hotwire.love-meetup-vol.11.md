@@ -33,6 +33,7 @@
 
 - Hotwireでモーダルを作ってた
 - 参考資料 [How to make modals in a Rails application using Hotwire?](https://www.hotrails.dev/articles/rails-modals-with-hotwire)
+- 本日の成果 https://github.com/hotwire-love/touhyosan/pull/41
 
 ## チェックアウト
 - もりきよ
