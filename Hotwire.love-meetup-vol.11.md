@@ -35,6 +35,15 @@
 - 参考資料 [How to make modals in a Rails application using Hotwire?](https://www.hotrails.dev/articles/rails-modals-with-hotwire)
 - 本日の成果 https://github.com/hotwire-love/touhyosan/pull/41
 
+## お役立ち情報 by かわたくさん
+
+チェックアウトで紹介させていただいた Hotwire の tips をツイッターで投稿している人に関して、見やすいリンクを見つけました。
+
+- Hotwire tip 30 (from:ilrock__) とツイッターで検索
+  - https://twitter.com/search?q=Hotwire%20tip%2030%20(from%3Ailrock__)&src=typed_query&f=live
+- GitHub リポジトリ https://github.com/ilrock/thirty_days_of_hotwire
+
+
 ## チェックアウト
 - もりきよ
     - 目標達成できてよかった
