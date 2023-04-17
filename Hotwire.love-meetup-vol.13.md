@@ -15,7 +15,9 @@
   - 最近 Testable Firebase を読みました
   - できるだけ新しい Firebase の本を探してたら見つけました
 
-## モブプロ
+## 次回以降のモブプロに向けた議論
+
+https://github.com/hotwire-love/touhyosan/issues/36 の対応に向けた設計や実装方針の話
 
 - PR の確認
 - 今あがっている issue からお題を選ぶ
