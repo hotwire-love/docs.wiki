@@ -1,0 +1,83 @@
+## 自己紹介
+- いとう
+    - Railsプログラマ
+- ひーくん
+    - Hotwire大好き
+    - Strada、まだ時間かかりそう？
+    - https://discuss.hotwired.dev/t/strada-release-date/2607/16
+- おくだ
+    - プログラマやテックリード
+    - Rails問わず
+    - Goもやってる
+    - 最近Hotwireを使ってる
+    - Kaigi on Railsのプロポーザルのインプットにしたい
+    - CORSエラーを起こしやすい？
+- もりきよ
+    - turbo frameの中からpost/deleteをリクエストしたときにトップページでリクエストしたいが、frameの中で切り替わってしまう問題に遭遇した
+    - 必ずtopではない、どう分岐すればいいか相談したい
+- あしだ
+    - フリーランスRailsエンジニア
+    - 自作アプリをHotwire対応した
+    - その後Nuxt3にした
+    - がっつり未満？
+- にゃたり
+    - 仕事でもHotwire使ってる
+    - Hotwire.loveにも参加している
+    - フォームのテストでrack-test使う、JSなしでテストできる
+- moco
+    - AWSのmediaコンバートとRailsアプリの連携アプリを実装
+    - 3週間ぐらいかかってやっと終わった
+    - Turboはあらためて勉強したい
+- こみなみ
+    - フリーエンジニア
+    - RailsよりRubyの方が長い
+    - rails newでHotwireをskipしたけど、skipできてなかった？
+- やす
+    - ソニックガーデンのプログラマ
+    - 3〜4回目、久々の参加
+    - 業務でも使っている
+    - 最近ハマった
+    - https://discuss.hotwired.dev/t/authentication-and-devise-with-broadcasts/1752/3?u=shawnaukstak
+    - turbo streamだとcurrent_userが使えないらしい
+
+## モブプロ
+- 今日やるissue = https://github.com/hotwire-love/touhyosan/issues/36#issuecomment-1525162106
+- draggableにしたPR = https://github.com/hotwire-love/touhyosan/pull/51
+    - 使用したライブラリ = https://shopify.github.io/draggable/
+- live reloadできる？→ライブラリがあるっぽい
+    - https://zenn.dev/shita1112/books/cat-hotwire-turbo/viewer/tips#turbo%E3%81%A7%E3%83%A9%E3%82%A4%E3%83%96%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89
+- Hotwireでsubmitする方法は？
+    - formオブジェクトを直接submitすると良いのでは
+- bind(this)はなぜ必要？
+    - bindしないとonStopのthisがundefinedになってしまう
+    - https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Operators/this
+
+## チェックアウト
+- やす
+    - Stimulusのイベントを扱うのが難しそう
+- にゃたり
+    - いい感じで進んでる
+    - 投票さん、いつの間にかHotwireを駆使するアプリに成長していってる！
+- おくだ
+    - モブプロが久々、すごいスピード感
+    - bind(this)を勉強していきたい
+    - 次までにしっかり勉強していきたい
+- moco
+    - HotwireだけでなくRailsの勉強にもなった
+- もりきよ
+    - 結果的に配列をパラメータで持つよりも良かった
+    - HotwireはなるべくJSを使わない思想だが、とはいえJSの知識も大事になる部分がある
+- こみなみ
+    - ついていくのは大変なところもあったが、参加して良かった
+- あしだ
+    - 投票さんの仕様がわからないところがあった
+    - pgのwarningが消えなかった
+    - あとで確認したい
+- ひーくん
+    - 久々のJS回
+    - いろいろハマりそうなところをワイガヤで話せたのは良かった
+- いとう
+    - みんなの協力があるとすごく進捗するね！
+
+## 次回
+- 5/25(木) 18:00から
