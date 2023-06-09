@@ -39,7 +39,7 @@
   - attribute の default オプションに lambda が指定できる
   - Faker でランダムな何かをデフォルト名に設定するとよさそう
 
-## トーク会
+## トーク
 
 - `params[:commit]` って何？
   - 登録ボタンが `<input type="submit" name="commit" value="登録する" />` となっている
