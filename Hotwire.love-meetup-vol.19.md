@@ -1,0 +1,81 @@
+## チェックイン（自己紹介）
+
+- いとうさん
+  - Hotwireはあまり詳しくなく、トピックも今日はない
+  - とりあえずイーロン・マスクは Twitter をおもちゃにするのやめてほしい
+- いちろうさん
+  - 石垣島から参加してます
+  - 関わる業務でけっこう使ってます、あったほうが確実にいいなと思っています
+- swamp09さん
+  - Railsは業務でよく使ってます、が Hotwire はまだあまりないです
+  - 最近、Hotwireを使うことになったので、何かしら聞ければなと
+- もりきよ
+  - ファイルダウンロードのリクエストで turbo は使えない？
+  - 最近ハマったので、何か解決策が見つかるといいなと思ってます
+- こみなみさん
+  - Hotwire.love で開発している投票さんのネタについて話せたらなーと思ってます
+- ひーくん
+  - Hotwire になる前の Turbo JS のころから好きです
+  - iOS用のブランチに動きがでてきたので気になってます
+- ニャタリさん
+  - 業務で Rails/Hotwire を積極的につかってます
+  - ネイティブアプリに関する動きがありそうで気になってます 
+    - https://twitter.com/joemasilotti
+
+## フリートーク
+
+- Turbo でリクエストから flash メッセージ出すとき、みんなどうしてる？
+  - turbo_stream だと flash を render するパーシャルを挟んでいけば出せる、がめんどくさい
+  - turbo_stream はレイアウト共有できるので、そこで flash を render する処理を書けばいい
+    - https://zenn.dev/shita1112/books/cat-hotwire-turbo/viewer/tutorial-2#flash%E3%81%AEturbo-streams%E5%8C%96
+  - turbo_frame でどうするのがいい？
+  - 毎リクエスト view に flash を render する
+    - 毎度同じ処理を書く手間がかかる
+  - レスポンスヘッダにメッセージをいれておいて、JS でレスポンスヘッダーを参照して表示させる
+    - turbo_stream layout とレスポンスヘッダー、2箇所にメッセージ出力処理を書く必要がある
+    - turbo_stream + turbo_frame のときに両方出力されないようにしたい
+      - turbo_stream layout では　`unless turbo_frame_request?` のときだけ flash メッセージを出力したらよさそう
+  - render するときに layout オプションを明示したらよい？
+    - でも毎回オプションを書くのは、それは layout の意味があるのか？という気持ちになるし、手間もかかる
+  - after_action で全部 action cable stream で flash メッセージがあれば送り込むとか？
+    - メッセージの出力処理を統一できそうだが、最終手段にしたいｗ
+    - https://discuss.hotwired.dev/t/flash-messages-with-turbo/2345/9
+  - turbo_frame_request のときに layout: false にせず、一箇所で指定できたらいい？
+    - README に書かれてる
+      - https://github.com/hotwired/turbo-rails#a-note-on-custom-layouts
+    - flash メッセージを出力する要素を turbo_frame_tag でくくっておけばよい？
+      - ↓懇親会にて
+      - turbo_stream は複数の update ができるけど、turbo_frame は1箇所だけでは？
+      - flash メッセージを出力する turbo_stream タグを layout に埋め込んでおくと動くかも？
+        - 正攻法ではなさそうだから、動かなくなる可能性もありそう
+    - 次回以降、投票さんに組み込んでみてもよいかも
+- TURBO_STREAM リクエストのときにサーバーサイドでエラーが起きた際の画面表示
+  - エラーハンドリングしそこねていて、サーバーサイドで500エラーがおきたときに、クライアントには何も表示されないことがある
+  - エラーがおきたことを画面でわかるようにしたい
+  - turbo のイベントを監視して500エラーだったらエラー制御する stimulus コントローラーをいれておくとよいかも
+    - flash メッセージをだしたり
+    - 500ページに visit するとか
+  - turbo:submit-end は発火する
+    - `response.status === 500` を判定してエラーハンドリングすることはできそう
+    - エラー用の turbo イベントがあればそちらを使いたい
+  - turbo:fetch-request-error は500エラーで発火しない
+    - どういときにこのイベントを利用するのだろう？
+  - RAILS_ENV=develpmentのときは500ページではなく、赤いエラー画面を表示したい
+    - Turbo などクライアントサイドで判定できたら、エラー表示できるのでは？
+
+## チェックアウト（感想）
+
+- いとうさん
+  - 今回は技術的なネタで投票さんにも組み込めそうでよかった
+- こみなみさん
+  - 今回もおもしろかったです
+- いちろうさん
+  - flash メッセージ表示の件が解決してよかった
+  - 内部エラーのことは考えてなかったので組み込んでいきたい
+- ひーくん
+  - みんな完全に時計をわすれて夢中になってたのよかった
+- ニャタリさん
+  - 今回も濃い内容で、どちらも実戦投入できそうで満足です
+- もりきよ
+  - hotwireの進化がはやくて追いつくのも大変だけど、そこがおもしろいかも 
+  - （今回は話せなかった）「Hotwireどうやって盛り上げる」ネタも話したい
