@@ -25,7 +25,7 @@
 ## フリートーク
 
 - Turbo でリクエストから flash メッセージ出すとき、みんなどうしてる？
-  - turbo_stream だと flash を render するパーシャルを挟んでいけば出せる、がめんどくさい
+  - flash を render するパーシャル view を挟んでいけば出せる、がめんどくさい
   - turbo_stream はレイアウト共有できるので、そこで flash を render する処理を書けばいい
     - https://zenn.dev/shita1112/books/cat-hotwire-turbo/viewer/tutorial-2#flash%E3%81%AEturbo-streams%E5%8C%96
   - turbo_frame でどうするのがいい？
