@@ -58,7 +58,7 @@
   - turbo のイベントを監視して500エラーだったらエラー制御する stimulus コントローラーをいれておくとよいかも
     - flash メッセージを toast 出せるとよさそう
     - 500ページに visit するとか
-　　　　- turbo の event で制御できないか？
+  - turbo の event で制御できないか？
   - turbo:submit-end は発火する
     - `response.status === 500` を判定してエラーハンドリングすることはできそう
     - エラー用の turbo イベントがあればそちらを使いたい
